@@ -1,0 +1,3 @@
+# Never put the settings file in the image. Cloud Run passes the settings in.
+.env
+__pycache__/
